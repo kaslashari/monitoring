@@ -1,0 +1,4 @@
+[
+  { "id": "1", "message": "Agent 12 escalation rate", "severity": "High" },
+  { "id": "2", "message": "Agent 7 unanswered calls", "severity": "Medium" }
+]
